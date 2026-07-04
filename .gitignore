@@ -1,0 +1,4 @@
+# ignore modules files
+/node_modules
+
+/config/dev.env
